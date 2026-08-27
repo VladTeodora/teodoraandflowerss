@@ -1,0 +1,2407 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Teodora&flowers - Buchete handmade din flori de săpun și satin.">
+
+<title>Teodora&flowers | Buchete handmade</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+:root{
+  --roz:#d9a6ad;
+  --roz-inchis:#a95f6b;
+  --roz-deschis:#f8e9eb;
+  --crem:#fffaf7;
+  --maro:#49383b;
+  --auriu:#b9975b;
+  --alb:#ffffff;
+  --gri:#75686b;
+  --verde:#62856b;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Georgia,"Times New Roman",serif;
+  background:var(--crem);
+  color:var(--maro);
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+button,
+input,
+textarea,
+select{
+  font-family:inherit;
+}
+
+.container{
+  width:min(1150px,92%);
+  margin:auto;
+}
+
+/* HEADER */
+
+header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(255,250,247,.96);
+  border-bottom:1px solid #eadbdd;
+  backdrop-filter:blur(10px);
+}
+
+.nav{
+  min-height:78px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.logo{
+  color:var(--roz-inchis);
+  font-size:27px;
+  white-space:nowrap;
+}
+
+.logo span{
+  font-style:italic;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:28px;
+}
+
+nav a{
+  font-family:Arial,sans-serif;
+  font-size:14px;
+}
+
+nav a:hover{
+  color:var(--roz-inchis);
+}
+
+.cart-button{
+  border:none;
+  background:var(--roz-inchis);
+  color:white;
+  padding:11px 17px;
+  border-radius:30px;
+  cursor:pointer;
+  font-family:Arial,sans-serif;
+  font-weight:bold;
+}
+
+.cart-count{
+  background:white;
+  color:var(--roz-inchis);
+  padding:2px 7px;
+  border-radius:20px;
+  margin-left:5px;
+}
+
+/* HERO */
+
+.hero{
+  min-height:680px;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  background:
+    radial-gradient(circle at 20% 30%,#f6dfe2 0,transparent 25%),
+    radial-gradient(circle at 80% 70%,#efd1d5 0,transparent 25%),
+    var(--crem);
+  padding:80px 20px;
+}
+
+.hero-content{
+  max-width:780px;
+}
+
+.small-title{
+  text-transform:uppercase;
+  letter-spacing:4px;
+  color:var(--auriu);
+  font-family:Arial,sans-serif;
+  font-size:12px;
+  margin-bottom:20px;
+}
+
+.hero h1{
+  color:var(--roz-inchis);
+  font-size:clamp(48px,8vw,88px);
+  line-height:.95;
+  font-weight:500;
+  margin-bottom:28px;
+}
+
+.hero h1 span{
+  font-style:italic;
+}
+
+.hero p{
+  max-width:650px;
+  margin:auto;
+  color:var(--gri);
+  font-size:19px;
+  line-height:1.8;
+  margin-bottom:35px;
+}
+
+.button{
+  display:inline-block;
+  padding:14px 27px;
+  border-radius:30px;
+  font-family:Arial,sans-serif;
+  font-size:14px;
+  font-weight:bold;
+  cursor:pointer;
+  border:none;
+}
+
+.button-primary{
+  background:var(--roz-inchis);
+  color:white;
+}
+
+.button-secondary{
+  border:1px solid var(--roz-inchis);
+  color:var(--roz-inchis);
+  background:transparent;
+  margin-left:8px;
+}
+
+/* SECTIONS */
+
+section{
+  padding:95px 0;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.section-title h2{
+  font-size:43px;
+  font-weight:500;
+  color:var(--roz-inchis);
+  margin-bottom:12px;
+}
+
+.section-title p{
+  color:var(--gri);
+  max-width:620px;
+  margin:auto;
+  line-height:1.7;
+}
+
+/* PRODUCTS */
+
+#produse{
+  background:white;
+}
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.product{
+  border:1px solid #eadbdd;
+  border-radius:20px;
+  overflow:hidden;
+  background:var(--crem);
+  transition:.25s;
+}
+
+.product:hover{
+  transform:translateY(-5px);
+  box-shadow:0 15px 35px rgba(80,40,50,.08);
+}
+
+.product img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  display:block;
+}
+
+.product-info{
+  padding:24px;
+}
+
+.product-info h3{
+  color:var(--roz-inchis);
+  font-size:24px;
+  font-weight:500;
+  margin-bottom:8px;
+}
+
+.product-info p{
+  color:var(--gri);
+  font-size:14px;
+  line-height:1.6;
+  min-height:45px;
+}
+
+.product-bottom{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-top:20px;
+  flex-wrap:wrap;
+}
+
+.price{
+  color:var(--roz-inchis);
+  font-family:Arial,sans-serif;
+  font-weight:bold;
+}
+
+.stock{
+  color:var(--verde);
+  font-family:Arial,sans-serif;
+  font-size:12px;
+  font-weight:bold;
+}
+
+.add-button{
+  border:none;
+  background:var(--maro);
+  color:white;
+  padding:10px 15px;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+.add-button:disabled{
+  background:#aaa;
+  cursor:not-allowed;
+}
+
+/* ABOUT */
+
+.about{
+  background:var(--roz-deschis);
+}
+
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+
+.about h2{
+  color:var(--roz-inchis);
+  font-size:44px;
+  font-weight:500;
+}
+
+.about-text p{
+  color:var(--gri);
+  font-size:17px;
+  line-height:1.8;
+  margin-top:20px;
+}
+
+.about-box{
+  background:white;
+  padding:45px;
+  border-radius:25px;
+  border:1px solid #eadbdd;
+}
+
+.about-box-item{
+  padding:20px 0;
+  border-bottom:1px solid #eee0e2;
+}
+
+.about-box-item:last-child{
+  border-bottom:none;
+}
+
+.about-box-item strong{
+  color:var(--roz-inchis);
+  display:block;
+  font-size:18px;
+  margin-bottom:5px;
+}
+
+.about-box-item span{
+  color:var(--gri);
+  font-family:Arial,sans-serif;
+  font-size:14px;
+}
+
+/* DELIVERY */
+
+.delivery{
+  text-align:center;
+}
+
+.delivery-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.delivery-card{
+  padding:35px 25px;
+  background:white;
+  border:1px solid #eadbdd;
+  border-radius:20px;
+}
+
+.delivery-icon{
+  font-size:35px;
+  margin-bottom:15px;
+}
+
+.delivery-card h3{
+  color:var(--roz-inchis);
+  margin-bottom:10px;
+  font-size:21px;
+}
+
+.delivery-card p{
+  color:var(--gri);
+  font-size:14px;
+  line-height:1.6;
+}
+
+/* TRANSPORT */
+
+.transport-info{
+  margin-top:35px;
+  background:var(--roz-deschis);
+  border-radius:20px;
+  padding:25px;
+  text-align:center;
+}
+
+.transport-info strong{
+  color:var(--roz-inchis);
+}
+
+.transport-info p{
+  margin-top:8px;
+  color:var(--gri);
+  font-family:Arial,sans-serif;
+  font-size:14px;
+}
+
+/* CONTACT */
+
+.contact{
+  background:var(--maro);
+  color:white;
+  text-align:center;
+}
+
+.contact .section-title h2{
+  color:white;
+}
+
+.contact .section-title p{
+  color:#e7dfe0;
+}
+
+.contact-info{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.contact-button{
+  background:white;
+  color:var(--roz-inchis);
+  padding:14px 24px;
+  border-radius:30px;
+  font-family:Arial,sans-serif;
+  font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+  background:#36282b;
+  color:#dfd1d3;
+  padding:28px;
+  text-align:center;
+  font-family:Arial,sans-serif;
+  font-size:13px;
+}
+
+/* CART */
+
+.cart-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(30,20,22,.5);
+  z-index:2000;
+  display:none;
+}
+
+.cart-overlay.active{
+  display:block;
+}
+
+.cart{
+  position:absolute;
+  right:0;
+  top:0;
+  height:100%;
+  width:min(470px,100%);
+  background:var(--crem);
+  padding:30px;
+  overflow-y:auto;
+}
+
+.cart-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:30px;
+}
+
+.cart-header h2{
+  color:var(--roz-inchis);
+  font-weight:500;
+}
+
+.close-cart{
+  border:none;
+  background:transparent;
+  font-size:28px;
+  cursor:pointer;
+}
+
+.cart-item{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  padding:18px 0;
+  border-bottom:1px solid #eadbdd;
+}
+
+.cart-item h4{
+  color:var(--roz-inchis);
+  margin-bottom:5px;
+}
+
+.cart-item p{
+  font-family:Arial,sans-serif;
+  font-size:13px;
+}
+
+.quantity-controls{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-top:10px;
+}
+
+.quantity-controls button{
+  border:none;
+  width:26px;
+  height:26px;
+  border-radius:50%;
+  cursor:pointer;
+  background:var(--roz-inchis);
+  color:white;
+}
+
+.remove-item{
+  border:none;
+  background:none;
+  color:#a65d66;
+  cursor:pointer;
+  font-size:12px;
+  margin-top:7px;
+}
+
+.cart-summary{
+  margin-top:20px;
+  padding-top:15px;
+  border-top:1px solid #eadbdd;
+}
+
+.summary-row{
+  display:flex;
+  justify-content:space-between;
+  padding:7px 0;
+  font-family:Arial,sans-serif;
+  font-size:14px;
+}
+
+.summary-row.total{
+  font-size:20px;
+  font-weight:bold;
+  color:var(--roz-inchis);
+  border-top:1px solid #eadbdd;
+  margin-top:8px;
+  padding-top:15px;
+}
+
+.free-delivery{
+  color:var(--verde);
+  font-weight:bold;
+}
+
+.checkout{
+  width:100%;
+  margin-top:20px;
+}
+
+.checkout-form{
+  margin-top:25px;
+  display:none;
+}
+
+.checkout-form.active{
+  display:block;
+}
+
+.checkout-form h3{
+  color:var(--roz-inchis);
+  margin-bottom:15px;
+  font-weight:500;
+}
+
+.form-group{
+  margin-bottom:13px;
+}
+
+.form-group label{
+  display:block;
+  font-family:Arial,sans-serif;
+  font-size:12px;
+  margin-bottom:5px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select{
+  width:100%;
+  padding:12px;
+  border:1px solid #decfd1;
+  border-radius:10px;
+  background:white;
+  outline:none;
+}
+
+.form-group textarea{
+  min-height:80px;
+  resize:vertical;
+}
+
+/* BANK */
+
+.bank-details{
+  display:none;
+  background:white;
+  border:1px solid #eadbdd;
+  border-radius:15px;
+  padding:18px;
+  margin:15px 0;
+  font-family:Arial,sans-serif;
+}
+
+.bank-details.active{
+  display:block;
+}
+
+.bank-details h4{
+  color:var(--roz-inchis);
+  margin-bottom:10px;
+}
+
+.bank-details p{
+  font-size:13px;
+  line-height:1.7;
+}
+
+.bank-details .iban{
+  font-weight:bold;
+  font-size:15px;
+  word-break:break-all;
+  color:var(--maro);
+}
+
+.copy-iban{
+  margin-top:12px;
+  border:none;
+  background:var(--roz-inchis);
+  color:white;
+  padding:9px 14px;
+  border-radius:20px;
+  cursor:pointer;
+  font-size:12px;
+}
+
+.empty-cart{
+  text-align:center;
+  color:var(--gri);
+  padding:40px 0;
+}
+
+/* MOBILE */
+
+@media(max-width:800px){
+
+  nav ul{
+    display:none;
+  }
+
+  .hero{
+    min-height:580px;
+  }
+
+  .products,
+  .delivery-grid,
+  .about-grid{
+    grid-template-columns:1fr;
+  }
+
+  .about h2{
+    font-size:36px;
+  }
+
+  .section-title h2{
+    font-size:36px;
+  }
+
+  .button-secondary{
+    margin-left:0;
+    margin-top:10px;
+  }
+
+  .cart{
+    padding:22px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="container nav">
+
+<a href="#acasa" class="logo">
+Teodora<span>&flowers</span>
+</a>
+
+<nav>
+<ul>
+<li><a href="#acasa">Acasă</a></li>
+<li><a href="#produse">Buchete</a></li>
+<li><a href="#despre">Despre noi</a></li>
+<li><a href="#livrare">Livrare</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<button class="cart-button" onclick="openCart()">
+🛍️ Coș
+<span class="cart-count" id="cartCount">0</span>
+</button>
+
+</div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="acasa">
+
+<div class="hero-content">
+
+<div class="small-title">
+Handmade • flori de săpun • satin
+</div>
+
+<h1>
+Flori care<br>
+<span>rămân în suflet.</span>
+</h1>
+
+<p>
+Buchete elegante realizate manual din flori de săpun și satin,
+create pentru a transforma fiecare cadou într-o amintire specială.
+</p>
+
+<a href="#produse" class="button button-primary">
+Descoperă colecția
+</a>
+
+<a href="#contact" class="button button-secondary">
+Contactează-ne
+</a>
+
+</div>
+</section>
+
+
+<!-- PRODUSE -->
+
+<section id="produse">
+
+<div class="container">
+
+<div class="section-title">
+
+<div class="small-title">
+Colecția noastră
+</div>
+
+<h2>Buchete handmade</h2>
+
+<p>
+Alege produsul preferat și adaugă-l în coș.
+</p>
+
+</div>
+
+<div class="products">
+
+
+<!-- PRODUS 1 -->
+
+<article class="product">
+
+<a href="imagini/buchet1.jpg" target="_blank">
+<img src="imagini/buchet1.jpg" alt="Buchet cu Stich">
+</a>
+
+<div class="product-info">
+
+<h3>Buchet cu Stich</h3>
+
+<p>
+Buchet delicat din flori de satin,
+potrivit pentru un cadou special.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">150 lei</span>
+
+<span class="stock" id="stock1">Stoc: 1</span>
+
+<button class="add-button"
+onclick="addToCart('Buchet cu Stich',150,1,'stock1')">
+Adaugă
+</button>
+
+</div>
+</div>
+</article>
+
+
+<!-- PRODUS 2 -->
+
+<article class="product">
+
+<a href="imagini/buchetrosu.jpg" target="_blank">
+<img src="imagini/buchetrosu.jpg" alt="Buchet Romantic">
+</a>
+
+<div class="product-info">
+
+<h3>Buchet Romantic</h3>
+
+<p>
+Buchet delicat din flori de satin,
+potrivit pentru un cadou special.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">70 lei</span>
+
+<span class="stock" id="stock2">Stoc: 10</span>
+
+<button class="add-button"
+onclick="addToCart('Buchet Romantic',70,10,'stock2')">
+Adaugă
+</button>
+
+</div>
+</div>
+</article>
+
+
+<!-- PRODUS 3 -->
+
+<article class="product">
+
+<a href="imagini/buchetroz.jpg" target="_blank">
+<img src="imagini/buchetroz.jpg" alt="Buchet Princess">
+</a>
+
+<div class="product-info">
+
+<h3>Buchet Princess</h3>
+
+<p>
+Un buchet spectaculos realizat manual,
+pentru momente memorabile.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">150 lei</span>
+
+<span class="stock" id="stock3">Stoc: 10</span>
+
+<button class="add-button"
+onclick="addToCart('Buchet Princess',150,10,'stock3')">
+Adaugă
+</button>
+
+</div>
+</div>
+</article>
+
+
+<!-- PRODUS 4 -->
+
+<article class="product">
+
+<a href="imagini/Buchetalbastru.jpg" target="_blank">
+<img src="imagini/Buchetalbastru.jpg" alt="Cutie Eleganta">
+</a>
+
+<div class="product-info">
+
+<h3>Cutie Eleganta</h3>
+
+<p>
+Cutie elegantă realizată manual,
+potrivită pentru un cadou special.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">45 lei</span>
+
+<span class="stock" id="stock4">Stoc: 1</span>
+
+<button class="add-button"
+onclick="addToCart('Cutie Eleganta',45,1,'stock4')">
+Adaugă
+</button>
+
+</div>
+</div>
+</article>
+
+
+<!-- PRODUS 5 -->
+
+<article class="product">
+
+<a href="imagini/cosinima.jpg" target="_blank">
+<img src="imagini/cosinima.jpg" alt="Cosulet inimioara">
+</a>
+
+<div class="product-info">
+
+<h3>Cosulet inimioara</h3>
+
+<p>
+Cosulet elegant realizat manual,
+potrivit pentru un cadou special.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">60 lei</span>
+
+<span class="stock" id="stock5">Stoc: 1</span>
+
+<button class="add-button"
+onclick="addToCart('Cosulet inimioara',60,1,'stock5')">
+Adaugă
+</button>
+
+</div>
+</div>
+</article>
+
+
+<!-- PRODUS 6 -->
+
+<article class="product">
+
+<a href="imagini/cosmov.jpg" target="_blank">
+<img src="imagini/cosmov.jpg" alt="Cosulet">
+</a>
+
+<div class="product-info">
+
+<h3>Cosulet</h3>
+
+<p>
+Cosulet elegant realizat manual,
+potrivit pentru un cadou special.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">30 lei</span>
+
+<span class="stock" id="stock6">Stoc: 6</span>
+
+<button class="add-button"
+onclick="addToCart('Cosulet',30,6,'stock6')">
+Adaugă
+</button>
+
+</div>
+</div>
+</article>
+
+
+<!-- PRODUS 7 -->
+
+<article class="product">
+
+<a href="imagini/cosroz.jpg" target="_blank">
+<img src="imagini/cosroz.jpg" alt="Cosulet special">
+</a>
+
+<div class="product-info">
+
+<h3>Cosulet special</h3>
+
+<p>
+Cosulet elegant realizat manual,
+potrivit pentru un cadou special.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">50 lei</span>
+
+<span class="stock" id="stock7">Stoc: 8</span>
+
+<button class="add-button"
+onclick="addToCart('Cosulet special',50,8,'stock7')">
+Adaugă
+</button>
+
+</div>
+</div>
+</article>
+
+
+<!-- PRODUS 8 -->
+
+<article class="product">
+
+<a href="imagini/sampanie.jpg" target="_blank">
+<img src="imagini/sampanie.jpg" alt="Cosulet onorabil">
+</a>
+
+<div class="product-info">
+
+<h3>Cosulet onorabil</h3>
+
+<p>
+Cosulet elegant realizat manual,
+potrivit pentru un cadou special.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">70 lei</span>
+
+<span class="stock" id="stock8">Stoc: 1</span>
+
+<button class="add-button"
+onclick="addToCart('Cosulet onorabil',70,1,'stock8')">
+Adaugă
+</button>
+
+</div>
+</div>
+</article>
+
+
+<!-- PRODUS 9 -->
+
+<article class="product">
+
+<a href="imagini/bicicleta.jpg" target="_blank">
+<img src="imagini/bicicleta.jpg" alt="Cosulet tip bicicleta">
+</a>
+
+<div class="product-info">
+
+<h3>Cosulet tip bicicleta</h3>
+
+<p>
+Cosulet elegant realizat manual,
+potrivit pentru un cadou special.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">35 lei</span>
+
+<span class="stock" id="stock9">Stoc: 5</span>
+
+<button class="add-button"
+onclick="addToCart('Cosulet tip bicicleta',35,5,'stock9')">
+Adaugă
+</button>
+
+</div>
+</div>
+</article>
+
+
+<!-- PRODUS 10 -->
+
+<article class="product">
+
+<a href="imagini/buchetromantic.jpg" target="_blank">
+<img src="imagini/buchetromantic.jpg" alt="Buchet romantic">
+</a>
+
+<div class="product-info">
+
+<h3>Buchet romantic</h3>
+
+<p>
+Buchet elegant realizat manual cu atenție,
+potrivit pentru un cadou special.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">150 lei</span>
+
+<span class="stock" id="stock10">Stoc: 20</span>
+
+<button class="add-button"
+onclick="addToCart('Buchet romantic',150,20,'stock10')">
+Adaugă
+</button>
+
+</div>
+</div>
+</article>
+
+
+<!-- PRODUS 11 -->
+
+<article class="product">
+
+<a href="imagini/buchetrose.jpg" target="_blank">
+<img src="imagini/buchetrose.jpg" alt="Buchet Rose">
+</a>
+
+<div class="product-info">
+
+<h3>Buchet Rose</h3>
+
+<p>
+Buchet elegant realizat manual,
+potrivit pentru un cadou special.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">170 lei</span>
+
+<span class="stock" id="stock11">Stoc: 15</span>
+
+<button class="add-button"
+onclick="addToCart('Buchet Rose',170,15,'stock11')">
+Adaugă
+</button>
+
+</div>
+</div>
+</article>
+
+
+<!-- PRODUS 12 -->
+
+<article class="product">
+
+<a href="imagini/buchetpremium.jpg" target="_blank">
+<img src="imagini/buchetpremium.jpg" alt="Buchet flori satin">
+</a>
+
+<div class="product-info">
+
+<h3>Buchet flori satin</h3>
+
+<p>
+Buchet elegant realizat manual,
+potrivit pentru un cadou special.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">150 lei</span>
+
+<span class="stock" id="stock12">Stoc: 20</span>
+
+<button class="add-button"
+onclick="addToCart('Buchet flori satin',150,20,'stock12')">
+Adaugă
+</button>
+
+</div>
+</div>
+</article>
+
+
+<!-- PRODUS 13 -->
+
+<article class="product">
+
+<a href="imagini/buchetlove.jpg" target="_blank">
+<img src="imagini/buchetlove.jpg" alt="Buchet love">
+</a>
+
+<div class="product-info">
+
+<h3>Buchet love</h3>
+
+<p>
+Buchet elegant realizat manual,
+potrivit pentru un cadou special.
+</p>
+
+<div class="product-bottom">
+
+<span class="price">120 lei</span>
+
+<span class="stock" id="stock13">Stoc: 20</span>
+
+<button class="add-button"
+onclick="addToCart('Buchet love',120,20,'stock13')">
+Adaugă
+</button>
+
+</div>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+
+<!-- DESPRE -->
+
+<section class="about" id="despre">
+
+<div class="container about-grid">
+
+<div class="about-text">
+
+<div class="small-title">
+Povestea Teodora&flowers
+</div>
+
+<h2>
+Făcut manual,<br>
+cu dragoste.
+</h2>
+
+<p>
+Teodora&flowers a pornit din pasiunea pentru flori,
+creativitate și cadouri care pot fi păstrate ca amintire.
+</p>
+
+<p>
+Fiecare buchet este realizat manual din flori de săpun
+și elemente din satin, cu atenție la fiecare detaliu.
+</p>
+
+</div>
+
+<div class="about-box">
+
+<div class="about-box-item">
+<strong>🌸 Handmade</strong>
+<span>Fiecare buchet este realizat manual.</span>
+</div>
+
+<div class="about-box-item">
+<strong>🎀 Flori de săpun & satin</strong>
+<span>Materiale alese pentru un cadou elegant.</span>
+</div>
+
+<div class="about-box-item">
+<strong>🎁 Cadoul perfect</strong>
+<span>Potrivite pentru aniversări și zile speciale.</span>
+</div>
+
+<div class="about-box-item">
+<strong>🇷🇴 Livrare în România</strong>
+<span>Trimitem comenzile în toată țara.</span>
+</div>
+
+</div>
+
+</div>
+</section>
+
+
+<!-- LIVRARE -->
+
+<section id="livrare">
+
+<div class="container">
+
+<div class="section-title">
+
+<div class="small-title">
+Comandă simplu
+</div>
+
+<h2>Cum funcționează?</h2>
+
+<p>
+De la alegerea produsului până la livrare,
+ne ocupăm de fiecare comandă cu atenție.
+</p>
+
+</div>
+
+<div class="delivery-grid">
+
+<div class="delivery-card">
+
+<div class="delivery-icon">🛍️</div>
+
+<h3>1. Alegi produsul</h3>
+
+<p>
+Alege produsul preferat și adaugă-l în coș.
+</p>
+
+</div>
+
+<div class="delivery-card">
+
+<div class="delivery-icon">💌</div>
+
+<h3>2. Plasezi comanda</h3>
+
+<p>
+Completezi datele și alegi metoda de plată.
+</p>
+
+</div>
+
+<div class="delivery-card">
+
+<div class="delivery-icon">🚚</div>
+
+<h3>3. Primești comanda</h3>
+
+<p>
+Pregătim cu grijă produsele și le trimitem.
+</p>
+
+</div>
+
+</div>
+
+<div class="transport-info">
+
+<strong>🚚 Transport: 20 lei</strong>
+
+<p>
+🎁 Transport GRATUIT pentru comenzi de minimum 300 lei.
+</p>
+
+</div>
+
+</div>
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<div class="section-title">
+
+<div class="small-title">
+Teodora&flowers
+</div>
+
+<h2>Hai să creăm ceva special.</h2>
+
+<p>
+Pentru comenzi personalizate sau întrebări,
+ne poți contacta direct.
+</p>
+
+</div>
+
+<div class="contact-info">
+
+<a
+class="contact-button"
+href="https://wa.me/40751904133"
+target="_blank">
+💬 WhatsApp
+</a>
+
+<a
+class="contact-button"
+href="https://mail.google.com/mail/?view=cm&fs=1&to=teovlad00@gmail.com"
+target="_blank">
+✉️ Email
+</a>
+
+<a
+class="contact-button"
+href="https://instagram.com/teodoraa.vld"
+target="_blank">
+📷 Instagram
+</a>
+
+</div>
+
+</div>
+</section>
+
+</main>
+
+
+<footer>
+© 2026 Teodora&flowers · Buchete handmade din flori de săpun și satin
+</footer>
+
+
+<!-- COS -->
+
+<div class="cart-overlay" id="cartOverlay">
+
+<div class="cart">
+
+<div class="cart-header">
+
+<h2>Coșul tău</h2>
+
+<button
+class="close-cart"
+onclick="closeCart()">
+×
+</button>
+
+</div>
+
+<div id="cartItems"></div>
+
+
+<div class="cart-summary">
+
+<div class="summary-row">
+
+<span>Produse</span>
+
+<strong id="productsTotal">
+0 lei
+</strong>
+
+</div>
+
+<div class="summary-row">
+
+<span>Transport</span>
+
+<strong id="deliveryPrice">
+20 lei
+</strong>
+
+</div>
+
+<div class="summary-row total">
+
+<span>Total</span>
+
+<strong id="cartTotal">
+20 lei
+</strong>
+
+</div>
+
+</div>
+
+
+<button
+class="button button-primary checkout"
+onclick="showCheckout()">
+
+Finalizează comanda
+
+</button>
+
+
+<!-- FORMULAR -->
+
+<div class="checkout-form" id="checkoutForm">
+
+<h3>Date pentru comandă</h3>
+
+
+<div class="form-group">
+
+<label>Nume și prenume *</label>
+
+<input
+type="text"
+id="customerName"
+placeholder="Numele tău"
+autocomplete="name">
+
+</div>
+
+
+<div class="form-group">
+
+<label>Telefon *</label>
+
+<input
+type="tel"
+id="customerPhone"
+placeholder="07xxxxxxxx"
+autocomplete="tel">
+
+</div>
+
+
+<div class="form-group">
+
+<label>Județ *</label>
+
+<input
+type="text"
+id="customerCounty"
+placeholder="Județ">
+
+</div>
+
+
+<div class="form-group">
+
+<label>Localitate *</label>
+
+<input
+type="text"
+id="customerCity"
+placeholder="Localitate">
+
+</div>
+
+
+<div class="form-group">
+
+<label>Adresă *</label>
+
+<input
+type="text"
+id="customerAddress"
+placeholder="Stradă, număr..."
+autocomplete="street-address">
+
+</div>
+
+
+<div class="form-group">
+
+<label>Metoda de plată *</label>
+
+<select id="payment" onchange="showBankDetails()">
+
+<option value="Ramburs la livrare">
+💵 Ramburs la livrare
+</option>
+
+<option value="Transfer bancar BCR">
+🏦 Transfer bancar
+</option>
+
+</select>
+
+</div>
+
+
+<!-- DATE BANCARE -->
+
+<div class="bank-details" id="bankDetails">
+
+<h4>🏦 Plata prin transfer bancar</h4>
+
+<p>
+Te rugăm să faci transferul bancar în contul de mai jos:
+</p>
+
+<br>
+
+<p>
+<strong>Beneficiar:</strong><br>
+Teodora&flowers
+</p>
+
+<br>
+
+<p>
+<strong>IBAN:</strong><br>
+
+<span class="iban" id="ibanDisplay">
+PUNE_IBANUL_TAU_AICI
+</span>
+
+</p>
+
+<button
+type="button"
+class="copy-iban"
+onclick="copyIBAN()">
+
+📋 Copiază IBAN-ul
+
+</button>
+
+<br><br>
+
+<p>
+După efectuarea transferului, comanda va fi verificată
+și pregătită pentru livrare.
+</p>
+
+</div>
+
+
+<div class="form-group">
+
+<label>Observații</label>
+
+<textarea
+id="customerMessage"
+placeholder="Culoare, mesaj pentru felicitare etc."></textarea>
+
+</div>
+
+
+<button
+class="button button-primary checkout"
+onclick="sendOrder()">
+
+Trimite comanda pe WhatsApp
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* ==================================================
+   CONFIGURARE IBAN
+   ==================================================
+
+   SCRIE IBAN-UL TĂU O SINGURĂ DATĂ AICI.
+
+   Exemplu:
+
+   const IBAN_BCR = "R0000000000000000";
+
+   ================================================== */
+
+const IBAN_BCR = "RO22 RNCB 0612 1737 9564 0001";
+
+
+/* ==================================================
+   COȘ
+   ================================================== */
+
+let cart = [];
+
+
+/* ==================================================
+   ADAUGĂ PRODUS
+   ================================================== */
+
+function addToCart(name,price,maxStock,stockId){
+
+  const existing = cart.find(
+    item => item.name === name
+  );
+
+  if(existing){
+
+    if(existing.quantity >= maxStock){
+
+      alert("Nu mai sunt suficiente produse în stoc.");
+
+      return;
+    }
+
+    existing.quantity++;
+
+  }else{
+
+    cart.push({
+
+      name:name,
+      price:price,
+      quantity:1,
+      maxStock:maxStock,
+      stockId:stockId
+
+    });
+
+  }
+
+  updateCart();
+
+  openCart();
+}
+
+
+/* ==================================================
+   ȘTERGE PRODUS
+   ================================================== */
+
+function removeFromCart(index){
+
+  cart.splice(index,1);
+
+  updateCart();
+
+}
+
+
+/* ==================================================
+   CANTITATE
+   ================================================== */
+
+function changeQuantity(index,change){
+
+  const item = cart[index];
+
+  if(!item) return;
+
+  const newQuantity =
+    item.quantity + change;
+
+  if(newQuantity <= 0){
+
+    removeFromCart(index);
+
+    return;
+
+  }
+
+  if(newQuantity > item.maxStock){
+
+    alert("Ai ajuns la limita stocului.");
+
+    return;
+
+  }
+
+  item.quantity = newQuantity;
+
+  updateCart();
+
+}
+
+
+/* ==================================================
+   CALCUL TOTAL PRODUSE
+   ================================================== */
+
+function calculateProductsTotal(){
+
+  return cart.reduce(
+    (total,item) =>
+      total + (item.price * item.quantity),
+    0
+  );
+
+}
+
+
+/* ==================================================
+   CALCUL TRANSPORT
+   ================================================== */
+
+function calculateDelivery(productsTotal){
+
+  if(productsTotal >= 300){
+
+    return 0;
+
+  }
+
+  return 20;
+
+}
+
+
+/* ==================================================
+   ACTUALIZARE COȘ
+   ================================================== */
+
+function updateCart(){
+
+  const cartItems =
+    document.getElementById("cartItems");
+
+  const cartCount =
+    document.getElementById("cartCount");
+
+  const productsTotalElement =
+    document.getElementById("productsTotal");
+
+  const deliveryPriceElement =
+    document.getElementById("deliveryPrice");
+
+  const cartTotalElement =
+    document.getElementById("cartTotal");
+
+
+  let productsTotal =
+    calculateProductsTotal();
+
+  let count = 0;
+
+
+  if(cart.length === 0){
+
+    cartItems.innerHTML = `
+      <div class="empty-cart">
+        Coșul tău este gol.
+      </div>
+    `;
+
+  }else{
+
+    cartItems.innerHTML = "";
+
+    cart.forEach((item,index)=>{
+
+      const itemTotal =
+        item.price * item.quantity;
+
+      count += item.quantity;
+
+
+      cartItems.innerHTML += `
+
+        <div class="cart-item">
+
+          <div>
+
+            <h4>
+              ${item.name}
+            </h4>
+
+            <p>
+              ${item.price} lei / produs
+            </p>
+
+            <div class="quantity-controls">
+
+              <button
+                onclick="changeQuantity(${index},-1)">
+                −
+              </button>
+
+              <strong>
+                ${item.quantity}
+              </strong>
+
+              <button
+                onclick="changeQuantity(${index},1)">
+                +
+              </button>
+
+            </div>
+
+            <button
+              class="remove-item"
+              onclick="removeFromCart(${index})">
+
+              Șterge
+
+            </button>
+
+          </div>
+
+          <strong>
+            ${itemTotal} lei
+          </strong>
+
+        </div>
+
+      `;
+
+    });
+
+  }
+
+
+  /* TRANSPORT */
+
+  const delivery =
+    calculateDelivery(productsTotal);
+
+
+  const finalTotal =
+    productsTotal + delivery;
+
+
+  cartCount.textContent =
+    count;
+
+
+  productsTotalElement.textContent =
+    productsTotal + " lei";
+
+
+  if(delivery === 0){
+
+    deliveryPriceElement.innerHTML =
+      '<span class="free-delivery">GRATUIT</span>';
+
+  }else{
+
+    deliveryPriceElement.textContent =
+      delivery + " lei";
+
+  }
+
+
+  cartTotalElement.textContent =
+    finalTotal + " lei";
+
+
+  updateStocks();
+
+}
+
+
+/* ==================================================
+   STOC
+   ================================================== */
+
+function updateStocks(){
+
+  const allProducts =
+    document.querySelectorAll(".product");
+
+
+  allProducts.forEach(product => {
+
+    const button =
+      product.querySelector(".add-button");
+
+    const stockElement =
+      product.querySelector(".stock");
+
+
+    if(!button || !stockElement){
+
+      return;
+
+    }
+
+
+    const onclickText =
+      button.getAttribute("onclick");
+
+
+    const match =
+      onclickText.match(
+        /addToCart\('.*?',\d+,\d+,'(.*?)'\)/
+      );
+
+
+    if(!match){
+
+      return;
+
+    }
+
+
+    const stockId =
+      match[1];
+
+
+    if(!stockElement.dataset.initial){
+
+      stockElement.dataset.initial =
+        parseInt(
+          stockElement.textContent
+            .replace("Stoc: ","")
+        );
+
+    }
+
+
+    const initialStock =
+      parseInt(
+        stockElement.dataset.initial
+      );
+
+
+    let inCart = 0;
+
+
+    cart.forEach(item => {
+
+      if(item.stockId === stockId){
+
+        inCart += item.quantity;
+
+      }
+
+    });
+
+
+    const remaining =
+      Math.max(0,initialStock - inCart);
+
+
+    stockElement.textContent =
+      "Stoc: " + remaining;
+
+
+    if(remaining <= 0){
+
+      button.disabled = true;
+
+      button.textContent =
+        "Stoc epuizat";
+
+    }else{
+
+      button.disabled = false;
+
+      button.textContent =
+        "Adaugă";
+
+    }
+
+  });
+
+}
+
+
+/* ==================================================
+   DESCHIDE COȘ
+   ================================================== */
+
+function openCart(){
+
+  document
+    .getElementById("cartOverlay")
+    .classList.add("active");
+
+}
+
+
+/* ==================================================
+   ÎNCHIDE COȘ
+   ================================================== */
+
+function closeCart(){
+
+  document
+    .getElementById("cartOverlay")
+    .classList.remove("active");
+
+}
+
+
+/* ==================================================
+   CHECKOUT
+   ================================================== */
+
+function showCheckout(){
+
+  if(cart.length === 0){
+
+    alert(
+      "Adaugă cel puțin un produs în coș."
+    );
+
+    return;
+
+  }
+
+
+  document
+    .getElementById("checkoutForm")
+    .classList.add("active");
+
+
+  showBankDetails();
+
+}
+
+
+/* ==================================================
+   AFIȘARE IBAN
+   ================================================== */
+
+function showBankDetails(){
+
+  const payment =
+    document.getElementById("payment").value;
+
+  const bankDetails =
+    document.getElementById("bankDetails");
+
+  const ibanDisplay =
+    document.getElementById("ibanDisplay");
+
+
+  if(payment === "Transfer bancar BCR"){
+
+    bankDetails.classList.add("active");
+
+    ibanDisplay.textContent =
+      IBAN_BCR;
+
+  }else{
+
+    bankDetails.classList.remove("active");
+
+  }
+
+}
+
+
+/* ==================================================
+   COPIERE IBAN
+   ================================================== */
+
+function copyIBAN(){
+
+  if(
+    !IBAN_BCR ||
+    IBAN_BCR === "PUNE_IBANUL_TAU_AICI"
+  ){
+
+    alert("IBAN-ul nu a fost configurat încă.");
+
+    return;
+
+  }
+
+
+  navigator.clipboard
+    .writeText(IBAN_BCR)
+    .then(()=>{
+
+      alert("IBAN-ul a fost copiat.");
+
+    })
+    .catch(()=>{
+
+      alert("Nu s-a putut copia automat IBAN-ul.");
+
+    });
+
+}
+
+
+/* ==================================================
+   VALIDARE TELEFON
+   ================================================== */
+
+function validPhone(phone){
+
+  const cleaned =
+    phone.replace(/[\s()-]/g,"");
+
+
+  return /^(\+40|0040|0)7\d{8}$/.test(cleaned);
+
+}
+
+
+/* ==================================================
+   TRIMITERE COMANDĂ
+   ================================================== */
+
+function sendOrder(){
+
+  const name =
+    document
+      .getElementById("customerName")
+      .value
+      .trim();
+
+
+  const phone =
+    document
+      .getElementById("customerPhone")
+      .value
+      .trim();
+
+
+  const county =
+    document
+      .getElementById("customerCounty")
+      .value
+      .trim();
+
+
+  const city =
+    document
+      .getElementById("customerCity")
+      .value
+      .trim();
+
+
+  const address =
+    document
+      .getElementById("customerAddress")
+      .value
+      .trim();
+
+
+  const payment =
+    document
+      .getElementById("payment")
+      .value;
+
+
+  const message =
+    document
+      .getElementById("customerMessage")
+      .value
+      .trim();
+
+
+  /* VALIDARE */
+
+  if(
+    !name ||
+    !phone ||
+    !county ||
+    !city ||
+    !address
+  ){
+
+    alert(
+      "Te rugăm să completezi toate câmpurile obligatorii."
+    );
+
+    return;
+
+  }
+
+
+  if(!validPhone(phone)){
+
+    alert(
+      "Te rugăm să introduci un număr de telefon valid."
+    );
+
+    return;
+
+  }
+
+
+  if(cart.length === 0){
+
+    alert("Coșul este gol.");
+
+    return;
+
+  }
+
+
+  if(
+    payment === "Transfer bancar BCR" &&
+    (
+      !IBAN_BCR ||
+      IBAN_BCR === "PUNE_IBANUL_TAU_AICI"
+    )
+  ){
+
+    alert(
+      "IBAN-ul nu este configurat. Completează IBAN_BCR în cod."
+    );
+
+    return;
+
+  }
+
+
+  /* PRODUSE */
+
+  let productsText = "";
+
+  const productsTotal =
+    calculateProductsTotal();
+
+
+  cart.forEach(item => {
+
+    const itemTotal =
+      item.price * item.quantity;
+
+
+    productsText +=
+      `${item.name} x ${item.quantity} = ${itemTotal} lei\n`;
+
+  });
+
+
+  /* TRANSPORT */
+
+  const delivery =
+    calculateDelivery(productsTotal);
+
+
+  const finalTotal =
+    productsTotal + delivery;
+
+
+  const deliveryText =
+    delivery === 0
+      ? "GRATUIT"
+      : delivery + " lei";
+
+
+  /* WHATSAPP */
+
+  const whatsappNumber =
+    "40751904133";
+
+
+  const ibanText =
+    payment === "Transfer bancar BCR"
+      ? IBAN_BCR
+      : "Nu se aplică";
+
+
+  const text =
+
+`Bună! Vreau să plasez o comandă la Teodora&flowers.
+
+🌸 PRODUSE:
+
+${productsText}
+💰 Total produse: ${productsTotal} lei
+🚚 Transport: ${deliveryText}
+💵 TOTAL FINAL: ${finalTotal} lei
+
+👤 DATE CLIENT:
+
+Nume: ${name}
+Telefon: ${phone}
+Județ: ${county}
+Localitate: ${city}
+Adresă: ${address}
+
+💳 Metoda de plată:
+${payment}
+
+🏦 IBAN:
+${ibanText}
+
+📝 Observații:
+${message || "Nicio observație"}
+
+Mulțumesc!`;
+
+
+  const url =
+    "https://wa.me/" +
+    whatsappNumber +
+    "?text=" +
+    encodeURIComponent(text);
+
+
+  window.open(
+    url,
+    "_blank"
+  );
+
+}
+
+
+/* ==================================================
+   ÎNCHIDERE LA CLICK ÎN AFARA COȘULUI
+   ================================================== */
+
+document
+  .getElementById("cartOverlay")
+  .addEventListener(
+    "click",
+    function(event){
+
+      if(event.target === this){
+
+        closeCart();
+
+      }
+
+    }
+  );
+
+
+/* ==================================================
+   PORNIRE SITE
+   ================================================== */
+
+updateCart();
+
+</script>
+
+</body>
+</html>
